@@ -1,0 +1,14 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dados locais e documentos internos
+data/
+DOC_VIVO.md
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
