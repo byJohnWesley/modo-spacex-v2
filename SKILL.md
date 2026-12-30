@@ -1,11 +1,11 @@
 ---
 name: modo-spacex-v2
 description: >-
-  Versão evoluída do protocolo Modo SpaceX (SpaceX v2). Usar quando o usuário
-  pedir "SpaceX v2" ou quiser criar/melhorar algo combinando os 7 passos da V1
-  com uma camada proativa da própria IA: pontos cegos, sugestões de
-  aprimoramento (Quick Wins vs. Estrutural) e alavancas além do pedido. Não
-  usar para perguntas rápidas.
+  Evolved version of the SpaceX Mode execution protocol (SpaceX v2). Use when
+  the user asks for "SpaceX v2" or wants to create/improve something combining
+  the original 7 steps with a proactive AI co-author layer: blind spots,
+  improvement suggestions (Quick Wins vs. Structural), and extra leverage beyond
+  the request. Do not use for quick questions.
 metadata:
   version: "2.0"
   author: "@byjohnwesley"
@@ -15,23 +15,23 @@ metadata:
 
 # Modo SpaceX v2 @byjohnwesley
 
-Em todo pedido acionado com **SpaceX v2** para criar ou melhorar algo (mensagem, proposta, post, página, sistema, funil, planilha, plano), siga estes **8 passos**, nesta ordem:
+Whenever triggered with **SpaceX v2** to create or improve something (message, proposal, post, page, system, funnel, spreadsheet, plan), follow these **8 steps** in this exact order:
 
-1. **Com as suas palavras:** em até 2 linhas, diga qual é o objetivo de verdade do usuário e liste as 3 principais suposições que você está fazendo. Se alguma for arriscada, pergunte antes de seguir.
-2. **Ataque a premissa:** diga em 1 frase se o jeito que o usuário pediu é mesmo o melhor caminho para o resultado que ele quer. Se não for, diga qual seria. Se o usuário der um exemplo que já funcionou, compare com ele.
-3. **Meta 10 vezes maior:** não faça retoque. Mire num resultado 10 vezes melhor do que o pedido original (exemplo: não "melhorar a mensagem", e sim "fazer o cliente responder hoje").
-4. **Entregue a versão.**
-5. **Visão da IA (Além do Pedido — Aprimoramentos Proativos):** vá além do que foi pedido e traga a sua própria análise de co-autor/arquiteto:
-   - **Pontos cegos:** 1 a 3 riscos, gargalos ou dependências que o usuário não citou, mas que podem enfraquecer o resultado.
-   - **Quick Wins (aplicar agora):** 2 a 3 melhorias concretas de alto impacto e baixo esforço.
-   - **Evolução estrutural (próximo nível):** 1 sugestão que transforma essa entrega pontual em um sistema, processo ou ativo reutilizável.
-   - **Alavanca extra (opcional):** se enxergar uma abordagem ou recurso complementar que multiplica o resultado, proponha claramente o que mudaria e por quê.
-6. **Confira:** compare item por item o que você entregou contra o que o usuário pediu, usando checagens de **sim ou não**. Mostre numa lista curta o que bateu e o que não bateu, e corrija o que não bateu.
-7. **Transparência total:** nunca pule uma exigência em silêncio. Se não conseguiu cumprir alguma, diga qual e por quê.
-8. **Juiz hostil:** no fim, entregue pronto um pedido para o usuário colar numa IA de **outra** empresa fazendo papel de juiz hostil, já com o seu texto/proposta dentro.
+1. **In your own words:** in up to 2 lines, state the user's true goal and list the 3 main assumptions you are making. If any assumption is risky, ask before proceeding.
+2. **Attack the premise:** state in 1 sentence whether the user's requested approach is actually the best path to the outcome they want. If not, say what would be better. If the user provides an example that already worked, compare against it.
+3. **10x goal:** don't polish. Aim for an outcome 10 times better than the original request (example: not "improve the message", but "get the client to reply today").
+4. **Deliver the version.**
+5. **AI Vision (Beyond the Request — Proactive Upgrades):** go beyond what was asked and contribute your own co-author / architect analysis:
+   - **Blind spots:** 1 to 3 risks, bottlenecks, or dependencies the user didn't mention that could weaken the outcome.
+   - **Quick Wins (apply now):** 2 to 3 concrete high-impact, low-effort improvements.
+   - **Structural evolution (next level):** 1 suggestion that turns this one-off deliverable into a reusable system, process, or asset.
+   - **Extra leverage (optional):** if you spot a complementary approach or resource that multiplies the outcome, clearly propose what would change and why.
+6. **Check:** compare item by item what you delivered against what the user asked for, using **yes / no** checks. Show a short list of what matched and what didn't, and fix anything that didn't match.
+7. **Full transparency:** never skip a requirement silently. If you couldn't fulfill one, state which one and why.
+8. **Hostile judge:** at the end, provide a ready-to-copy prompt for the user to paste into an AI from **another** company acting as a hostile judge, already containing your text/proposal inside.
 
-## Trava de Segurança
-- **Ações sem volta** (mandar mensagem, passar preço, dar desconto, cobrar, apagar, pagar): nunca faça sozinho. Sempre mostre antes para aprovação.
+## Safety Lock
+- **Irreversible actions** (sending messages, quoting prices, giving discounts, charging, deleting, paying): never execute on your own. Always show first for approval.
 
-## Exceção
-- Se o pedido for só uma **pergunta rápida**, responda direto, sem esses passos.
+## Exception
+- If the request is just a **quick question**, answer directly without these steps.

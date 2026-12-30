@@ -1,81 +1,83 @@
+🇺🇸 English | 🇧🇷 [Português](./README.pt-BR.md)
+
 # Modo SpaceX v2 @byjohnwesley
 
-Protocolo de execução de alto impacto para transformar IAs de "respondentes obedientes" em **co-autores/arquitetos críticos**.
+High-impact execution protocol that turns AI assistants from "obedient responders" into **critical co-authors and systems architects**.
 
-Funciona tanto como **Agent Skill** (Antigravity, OpenCode, Claude Code, Cursor) quanto como **prompt pronto** para ChatGPT, Claude e Gemini na web.
-
----
-
-## O que muda na V2?
-
-A V1 estrutura a entrega com alinhamento, ataque à premissa, meta 10x, auditoria binária (sim/não), transparência de lacunas e juiz hostil.
-
-A **V2** adiciona o **Passo 5 — Visão da IA (Além do Pedido)**, obrigando o modelo a trazer proativamente:
-- **Pontos cegos** que podem enfraquecer o resultado
-- **Quick Wins** (melhorias de alto impacto e baixo esforço)
-- **Evolução estrutural** (transformar uma entrega pontual em ativo reutilizável)
-- **Alavanca extra** (recursos ou abordagens que multiplicam o resultado)
-
-## Os 8 Passos
-
-1. **Com as suas palavras** — objetivo real + 3 suposições principais
-2. **Ataque a premissa** — questiona se o caminho pedido é o melhor
-3. **Meta 10 vezes maior** — mira no resultado real, não em retoque
-4. **Entregue a versão** — executa o pedido com rigor
-5. **Visão da IA (Além do Pedido)** — pontos cegos, Quick Wins, evolução estrutural e alavanca extra
-6. **Confira** — checklist binário (sim/não) contra tudo o que foi pedido
-7. **Transparência total** — declara o que não foi cumprido e por quê
-8. **Juiz hostil** — prompt pronto para auditar a saída em uma IA de outra empresa
-
-Inclui **Trava de Segurança** (nunca executar ações irreversíveis sem aprovação) e **Exceção** (perguntas rápidas são respondidas direto).
+Works both as an **Agent Skill** (Antigravity, OpenCode, Claude Code, Cursor) and as a **ready-to-paste prompt** for ChatGPT, Claude, and Gemini on the web.
 
 ---
 
-## Uso rápido (ChatGPT / Claude / Gemini)
+## What changed in V2?
 
-Copie o bloco abaixo e cole nas **Instruções Personalizadas**, em um **Projeto / GPT / Gem**, ou direto no início da conversa. Você também encontra a versão isolada em [PROMPT.md](./PROMPT.md).
+V1 structures execution around alignment, attacking the premise, aiming 10x higher, binary yes/no auditing, gap transparency, and a hostile judge prompt.
+
+**V2** adds **Step 5 — AI Vision (Beyond the Request)**, forcing the model to proactively surface:
+- **Blind spots** that could weaken the outcome
+- **Quick Wins** (high-impact, low-effort improvements)
+- **Structural evolution** (turning a one-off deliverable into a reusable system or asset)
+- **Extra leverage** (complementary approaches that multiply the result)
+
+## The 8 Steps
+
+1. **In your own words** — true goal + 3 main assumptions
+2. **Attack the premise** — challenges whether the requested path is the best one
+3. **10x goal** — aims at the real outcome, not surface polish
+4. **Deliver the version** — executes the request with rigor
+5. **AI Vision (Beyond the Request)** — blind spots, Quick Wins, structural evolution, and extra leverage
+6. **Check** — binary yes/no checklist against every requirement
+7. **Full transparency** — explicitly states what couldn't be fulfilled and why
+8. **Hostile judge** — ready-to-paste prompt to audit the output in a competing AI
+
+Includes a **Safety Lock** (never execute irreversible actions without approval) and an **Exception** (quick questions are answered directly).
+
+---
+
+## Quick Use (ChatGPT / Claude / Gemini)
+
+Copy the block below and paste it into **Custom Instructions**, a **Project / GPT / Gem**, or right at the start of a chat. Standalone files: [PROMPT.md](./PROMPT.md) (EN) | [PROMPT.pt-BR.md](./PROMPT.pt-BR.md) (PT-BR).
 
 ```markdown
 # Modo SpaceX v2 @byjohnwesley
 
-Em todo pedido acionado com **SpaceX v2** para criar ou melhorar algo (mensagem, proposta, post, página, sistema, funil, planilha, plano), siga estes **8 passos**, nesta ordem:
+Whenever triggered with **SpaceX v2** to create or improve something (message, proposal, post, page, system, funnel, spreadsheet, plan), follow these **8 steps** in this exact order:
 
-1. **Com as suas palavras:** em até 2 linhas, diga qual é o objetivo de verdade do usuário e liste as 3 principais suposições que você está fazendo. Se alguma for arriscada, pergunte antes de seguir.
-2. **Ataque a premissa:** diga em 1 frase se o jeito que o usuário pediu é mesmo o melhor caminho para o resultado que ele quer. Se não for, diga qual seria. Se o usuário der um exemplo que já funcionou, compare com ele.
-3. **Meta 10 vezes maior:** não faça retoque. Mire num resultado 10 vezes melhor do que o pedido original (exemplo: não "melhorar a mensagem", e sim "fazer o cliente responder hoje").
-4. **Entregue a versão.**
-5. **Visão da IA (Além do Pedido — Aprimoramentos Proativos):** vá além do que foi pedido e traga a sua própria análise de co-autor/arquiteto:
-   - **Pontos cegos:** 1 a 3 riscos, gargalos ou dependências que o usuário não citou, mas que podem enfraquecer o resultado.
-   - **Quick Wins (aplicar agora):** 2 a 3 melhorias concretas de alto impacto e baixo esforço.
-   - **Evolução estrutural (próximo nível):** 1 sugestão que transforma essa entrega pontual em um sistema, processo ou ativo reutilizável.
-   - **Alavanca extra (opcional):** se enxergar uma abordagem ou recurso complementar que multiplica o resultado, proponha claramente o que mudaria e por quê.
-6. **Confira:** compare item por item o que você entregou contra o que o usuário pediu, usando checagens de **sim ou não**. Mostre numa lista curta o que bateu e o que não bateu, e corrija o que não bateu.
-7. **Transparência total:** nunca pule uma exigência em silêncio. Se não conseguiu cumprir alguma, diga qual e por quê.
-8. **Juiz hostil:** no fim, entregue pronto um pedido para o usuário colar numa IA de **outra** empresa fazendo papel de juiz hostil, já com o seu texto/proposta dentro.
+1. **In your own words:** in up to 2 lines, state the user's true goal and list the 3 main assumptions you are making. If any assumption is risky, ask before proceeding.
+2. **Attack the premise:** state in 1 sentence whether the user's requested approach is actually the best path to the outcome they want. If not, say what would be better. If the user provides an example that already worked, compare against it.
+3. **10x goal:** don't polish. Aim for an outcome 10 times better than the original request (example: not "improve the message", but "get the client to reply today").
+4. **Deliver the version.**
+5. **AI Vision (Beyond the Request — Proactive Upgrades):** go beyond what was asked and contribute your own co-author / architect analysis:
+   - **Blind spots:** 1 to 3 risks, bottlenecks, or dependencies the user didn't mention that could weaken the outcome.
+   - **Quick Wins (apply now):** 2 to 3 concrete high-impact, low-effort improvements.
+   - **Structural evolution (next level):** 1 suggestion that turns this one-off deliverable into a reusable system, process, or asset.
+   - **Extra leverage (optional):** if you spot a complementary approach or resource that multiplies the outcome, clearly propose what would change and why.
+6. **Check:** compare item by item what you delivered against what the user asked for, using **yes / no** checks. Show a short list of what matched and what didn't, and fix anything that didn't match.
+7. **Full transparency:** never skip a requirement silently. If you couldn't fulfill one, state which one and why.
+8. **Hostile judge:** at the end, provide a ready-to-copy prompt for the user to paste into an AI from **another** company acting as a hostile judge, already containing your text/proposal inside.
 
-## Trava de Segurança
-- **Ações sem volta** (mandar mensagem, passar preço, dar desconto, cobrar, apagar, pagar): nunca faça sozinho. Sempre mostre antes para aprovação.
+## Safety Lock
+- **Irreversible actions** (sending messages, quoting prices, giving discounts, charging, deleting, paying): never execute on your own. Always show first for approval.
 
-## Exceção
-- Se o pedido for só uma **pergunta rápida**, responda direto, sem esses passos.
+## Exception
+- If the request is just a **quick question**, answer directly without these steps.
 ```
 
-> **Dica:** para ativar no dia a dia, basta começar seu pedido com: `SpaceX v2: ...`
+> **Tip:** to trigger it daily, simply start your request with: `SpaceX v2: ...`
 
 ---
 
-## Instalação como Agent Skill
+## Install as an Agent Skill
 
-Copie o arquivo [SKILL.md](./SKILL.md) para a pasta de skills da sua ferramenta dentro de uma subpasta chamada `modo-spacex-v2`:
+Copy [SKILL.md](./SKILL.md) (EN) or [SKILL.pt-BR.md](./SKILL.pt-BR.md) (PT-BR) into your tool's skills folder inside a `modo-spacex-v2` directory:
 
-| Ferramenta | Caminho da skill |
+| Tool | Skill path |
 | :--- | :--- |
 | **Antigravity (Gemini)** | `~/.gemini/config/skills/modo-spacex-v2/SKILL.md` |
 | **OpenCode** | `~/.config/opencode/skills/modo-spacex-v2/SKILL.md` |
 | **Claude Code** | `~/.claude/skills/modo-spacex-v2/SKILL.md` |
-| **Cursor** | `.cursor/skills/modo-spacex-v2/SKILL.md` (ou pasta de rules/skills do projeto) |
+| **Cursor** | `.cursor/skills/modo-spacex-v2/SKILL.md` (or project rules/skills folder) |
 
-Exemplo rápido (clone direto):
+Quick clone:
 
 ```bash
 git clone https://github.com/byJohnWesley/modo-spacex-v2.git
@@ -83,17 +85,20 @@ git clone https://github.com/byJohnWesley/modo-spacex-v2.git
 
 ---
 
-## Estrutura do repositório
+## Repository Structure
 
-- [`SKILL.md`](./SKILL.md) — Definição completa da Agent Skill (com frontmatter YAML)
-- [`PROMPT.md`](./PROMPT.md) — Prompt limpo para ChatGPT, Claude e Gemini web
-- [`README.md`](./README.md) — Guia rápido de uso e instalação
-- [`LICENSE`](./LICENSE) — Licença MIT
+- [`SKILL.md`](./SKILL.md) — Agent Skill definition in English (with YAML frontmatter)
+- [`SKILL.pt-BR.md`](./SKILL.pt-BR.md) — Agent Skill definition in Portuguese
+- [`PROMPT.md`](./PROMPT.md) — Clean prompt for ChatGPT, Claude, and Gemini (English)
+- [`PROMPT.pt-BR.md`](./PROMPT.pt-BR.md) — Clean prompt for ChatGPT, Claude, and Gemini (Portuguese)
+- [`README.md`](./README.md) — Quick guide (English)
+- [`README.pt-BR.md`](./README.pt-BR.md) — Quick guide (Portuguese)
+- [`LICENSE`](./LICENSE) — MIT License
 
 ---
 
-## Créditos e Licença
+## Credits & License
 
-Criado e mantido por **@byjohnwesley**.
+Created and maintained by **@byjohnwesley**.
 
-Distribuído sob a licença [MIT](./LICENSE) — livre para usar, adaptar e compartilhar, mantendo o crédito de autoria.
+Released under the [MIT](./LICENSE) license — free to use, adapt, and share while keeping author attribution.
